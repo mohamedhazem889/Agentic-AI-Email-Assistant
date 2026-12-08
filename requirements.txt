@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-dotenv
+langgraph>=0.6,<1
+langchain-groq
+langchain-huggingface
+langmem
+sentence-transformers
